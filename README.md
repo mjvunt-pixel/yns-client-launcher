@@ -2,7 +2,7 @@
 
 A Minecraft 1.21.11 client for Windows with its own launcher.
 
-**[Download YNS Client for Windows](https://github.com/mjvunt-pixel/yns-client-launcher/releases/latest/download/YNS-Client-Setup.zip)**
+**[Download YNS Client for Windows](https://github.com/mjvunt-pixel/yns-client-launcher/raw/main/YNS-Client-Setup.zip)**
 
 ![The YNS Client home screen](home.png)
 
